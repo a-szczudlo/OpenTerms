@@ -1,0 +1,10 @@
+{
+  "name": "openterms",
+  "version": "1.4.0",
+  "description": "Regulamin SaaS na prawie polskim: wywiad o produkcie i regulamin z frameworka OpenTerms (ADAPTACJA) albo checklista i raport z flagami ryzyk (WERYFIKACJA). Creativa Legal.",
+  "author": { "name": "Creativa Legal", "email": "office@creativa.legal", "url": "https://creativa.legal" },
+  "homepage": "https://openterms.creativa.legal",
+  "repository": "https://github.com/a-szczudlo/OpenTerms",
+  "keywords": ["regulamin", "saas", "terms-of-service", "legaltech", "polish-law", "dsa", "ai-act", "data-act"],
+  "skills": ["."]
+}

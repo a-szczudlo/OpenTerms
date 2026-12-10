@@ -1,0 +1,12 @@
+{
+  "name": "creativa-openterms",
+  "description": "OpenTerms - otwarty framework regulaminu SaaS i skill AI od kancelarii Creativa Legal",
+  "owner": { "name": "Creativa Legal", "email": "office@creativa.legal" },
+  "plugins": [
+    {
+      "name": "openterms",
+      "source": "./",
+      "description": "Regulamin SaaS na prawie polskim: adaptacja frameworka OpenTerms do produktu i weryfikacja gotowego regulaminu."
+    }
+  ]
+}
